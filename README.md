@@ -26,7 +26,9 @@ X Guard remains incomplete. Automated browser actions require approval and real-
 
 ## Licensing
 
-Original Astra-derived application code follows GPL-3.0-only. Vendored components retain their own licenses. huashu-chrome content-script code is MIT licensed; attribution and license are preserved in `src/vendor/huashu`. Generated icons are in `assets/icons`. Bundled media binaries retain separate upstream licenses.
+The existing GPL-3.0-only terms continue to apply to covered Astra-derived code. Vendored components retain their own licenses. huashu-chrome content-script code is MIT licensed; attribution and license are preserved in `src/vendor/huashu`. Generated icons are in `assets/icons`. Bundled media binaries retain separate upstream licenses.
+
+[MITNC-1.0](LICENSE) · [Independent work by bennix only / 仅限 bennix 可独立授权的原创内容](LICENSING.md)
 
 ## Official distribution territory and assumption of risk
 
